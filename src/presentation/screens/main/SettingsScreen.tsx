@@ -1,0 +1,44 @@
+import React from 'react';
+import { View, StyleSheet } from 'react-native';
+import { Text } from 'react-native-paper';
+import { COLORS, SPACING, TYPOGRAPHY } from '@/constants';
+
+const SettingsScreen: React.FC = () => {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Settings</Text>
+      <Text style={styles.subtitle}>Manage your account and preferences</Text>
+      <Text style={styles.comingSoon}>Coming Soon...</Text>
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: COLORS.background,
+    paddingHorizontal: SPACING.lg
+  },
+  title: {
+    fontSize: TYPOGRAPHY.sizes.xxl,
+    fontWeight: TYPOGRAPHY.weights.bold,
+    color: COLORS.text,
+    marginBottom: SPACING.sm,
+    textAlign: 'center'
+  },
+  subtitle: {
+    fontSize: TYPOGRAPHY.sizes.md,
+    color: COLORS.textSecondary,
+    textAlign: 'center',
+    marginBottom: SPACING.xl
+  },
+  comingSoon: {
+    fontSize: TYPOGRAPHY.sizes.lg,
+    color: COLORS.primary,
+    fontWeight: TYPOGRAPHY.weights.medium
+  }
+});
+
+export default SettingsScreen;
